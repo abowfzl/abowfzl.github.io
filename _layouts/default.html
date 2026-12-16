@@ -6,7 +6,9 @@ layout: compress
 {% include copyright.html %}
 <html lang="{{ site.locale | slice: 0,2 | default: "en" }}" class="no-js">
   <head>
-    {% include head.html %}
+    {% comment %}Run the theme's no-JS and copy-button setup before the navigation bundle.{% endcomment %}
+    {% capture theme_head %}{% include head.html %}{% endcapture %}
+    {{ theme_head | replace: '<script type="text/javascript">', '<script data-cfasync="false" type="text/javascript">' }}
     {% include head/custom.html %}
     
     {% if jekyll.environment == 'production' %}

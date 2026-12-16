@@ -3,14 +3,15 @@
     <script src="{{ script | relative_url }}"></script>
   {% endfor %}
 {% else %}
-  <script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
+  <script data-cfasync="false" src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
 {% endif %}
 
 {% if site.search == true or page.layout == "search" %}
   {%- assign search_provider = site.search_provider | default: "lunr" -%}
   {%- case search_provider -%}
     {%- when "lunr" -%}
-      {% include_cached search/lunr-search-scripts.html %}
+      {% capture search_scripts %}{% include_cached search/lunr-search-scripts.html %}{% endcapture %}
+      {{ search_scripts | replace: '<script src=', '<script data-cfasync="false" defer src=' }}
     {%- when "google" -%}
       {% include_cached search/google-search-scripts.html %}
     {%- when "algolia" -%}
@@ -18,9 +19,9 @@
   {%- endcase -%}
 {% endif %}
 
-<script src="{{ '/assets/js/reading.js' | relative_url }}" defer></script>
+<script data-cfasync="false" src="{{ '/assets/js/reading.js' | relative_url }}" defer></script>
 {% if page.lab %}
-  <script src="{{ '/assets/js/experiments.js' | relative_url }}" defer></script>
+  <script data-cfasync="false" src="{{ '/assets/js/experiments.js' | relative_url }}" defer></script>
 {% endif %}
 {% include analytics.html %}
 {% if jekyll.environment == 'production' %}

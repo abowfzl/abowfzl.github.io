@@ -25,7 +25,9 @@
         {% if site.search == true %}
         <button class="search__toggle" aria-controls="search-panel" aria-expanded="false" type="button">
           <span class="visually-hidden">{{ site.data.ui-text[site.locale].search_label | default: "Toggle search" }}</span>
-          <i class="fas fa-search"></i>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <circle cx="10" cy="10" r="7"></circle><path d="M15 15l6 6"></path>
+          </svg>
         </button>
         {% endif %}
         <button class="greedy-nav__toggle hidden" aria-controls="more-navigation" aria-expanded="false" type="button">
