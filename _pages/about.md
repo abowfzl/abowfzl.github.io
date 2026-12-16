@@ -5,10 +5,12 @@ title: "About me"
 author_profile: true
 breadcrumbs: false
 classes: field-notes
-description: "How I got from inventory and checkout at MooTanRoo to leading a team at Bajet and studying software repair at Shahid Beheshti University."
+description: "Abolfazl Moslemian is a software engineer and technical team lead at Bajet in Tehran. He studies automated program repair at Shahid Beheshti University."
 ---
 
-I’m Abolfazl Moslemian, a software engineer in Tehran. One of the first concurrency problems I worked on was a very ordinary shopping problem. Two people want the last item in stock. Which one gets it?
+I’m **{{ site.author.name }}** (<bdi lang="fa" dir="rtl">{{ site.author.native_name }}</bdi>), a software engineer and technical team lead at Bajet in Tehran. On [GitHub](https://github.com/{{ site.github_username }}) I go by **{{ site.github_username }}**.
+
+One of the first concurrency problems I worked on was a very ordinary shopping problem. Two people want the last item in stock. Which one gets it?
 
 At MooTanRoo I worked on the SQL behind stock updates, the checkout page and the code that estimated when an order would arrive. A delivery date had to account for holidays and the hours a warehouse could actually receive a package. I still like that kind of work: finding the rule that a perfectly reasonable first version of the code missed.
 
@@ -24,18 +26,27 @@ I took on the technical lead role in September 2025. I still write code, and I w
 
 ## A year in the lab
 
-After leaving Exbito in October 2023, I took a break from industry. At the University of Qom’s Smart Software Lab I worked with graduate students on machine learning, language models and image processing. Our [Travel Adviser](https://github.com/abowfzl/Travel-Adviser) project used a graph of travel data to help people plan a trip in Persian. I also completed Neo4j’s *Neo4j & LLM Fundamentals* course.
+I studied computer engineering at the University of Qom. After leaving Exbito in October 2023, I took a break from industry and joined the university’s Smart Software Lab. There I worked with graduate students on machine learning, language models and image processing. Our [Travel Adviser](https://github.com/abowfzl/Travel-Adviser) project used a graph of travel data to help people plan a trip in Persian. I also completed Neo4j’s *Neo4j & LLM Fundamentals* course.
 
-In September 2024 I started my master’s in data mining at Shahid Beheshti University. My research asks whether a language model can use earlier failures to suggest a repair. Two services can log the same timeout even if one request never arrived and the other completed. How do you tell when the old fix would make things worse?
+In September 2024 I started my master’s in computer science at Shahid Beheshti University, with a focus on data mining. My research asks whether a language model can use earlier failures to suggest a repair. Two services can log the same timeout even if one request never arrived and the other completed. How do you tell when the old fix would make things worse?
 
 I’ve been exploring that question in [ErrorLens]({{ '/portfolio/' | relative_url }}#errorlens). One surprisingly useful exercise was to write [three fixes for the same exception]({% post_url 2025-11-18-when-a-patch-passes %}) and ask which ones a reviewer should reject.
 
 ## CV and contact
 {: #cv }
 
-Both CVs cover my work as a software engineer. Pick the version closest to what you’re hiring for.
+For engineering roles, start with the first CV. For university applications and research collaborations, the two-page academic CV is the shortest introduction.
 
-[Banking and platforms (PDF)]({{ site.engineering_cv | relative_url }}){: .cv-link }
-[Applied AI and reliability (PDF)]({{ site.research_cv | relative_url }}){: .cv-link }
+<ul class="cv-list">
+{% for cv in site.data.cvs %}
+  <li>
+    <a class="cv-link" href="{{ cv.path | relative_url }}" type="application/pdf">
+      <strong>{{ cv.title | escape }}</strong>
+      <span>PDF · {{ cv.pages }} pages</span>
+      <small>{{ cv.description | escape }}</small>
+    </a>
+  </li>
+{% endfor %}
+</ul>
 
 You can [email me](mailto:{{ site.email }}) or find me on [LinkedIn](https://www.linkedin.com/in/abowfzl). If you’ve had to decide when a service should stop retrying and ask a person for help, I’d love to hear how you made that call.

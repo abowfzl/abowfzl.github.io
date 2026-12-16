@@ -141,6 +141,31 @@ body, .greedy-nav, .masthead, .search-content { background-color: #fcfcfa; }
   text-decoration: none;
 }
 
+/* Keep one link per document and expose the audience before the download. */
+.field-notes .page__content .cv-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.1em 0 1.8em;
+  border-top: 1px solid var(--line);
+}
+.cv-list li { margin: 0; border-bottom: 1px solid var(--line); }
+.field-notes .page__content .cv-list .cv-link {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .2rem .8rem;
+  padding: 1rem 0;
+  border: none;
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.45;
+}
+.cv-list span { color: #466073; font-size: 14px; white-space: nowrap; }
+.cv-list small { flex: 1 1 100%; color: var(--body); font-size: 16px; font-weight: 400; }
+.cv-list a:is(:hover, :focus-visible) strong { text-decoration: underline; }
+.cv-list a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
 @media (max-width: 700px) {
   .notebook .intro { display: flex; flex-direction: column-reverse; gap: 26px; align-items: flex-start; }
   .notebook .intro figure { width: 108px; }

@@ -1,0 +1,12 @@
+- title: Software engineering
+  description: My work on banking, payments and shared services in Java and C#.
+  path: "/files/CV_Abolfazl%20Moslemian.pdf"
+  pages: 6
+- title: Applied AI and reliability
+  description: How my work on software failures connects to my research on program repair.
+  path: "/files/AbolfazlMoslemian-CV.pdf"
+  pages: 6
+- title: Academic CV
+  description: My education, research and selected projects in computer science and AI.
+  path: "/files/Abolfazl-Moslemian-Academic-CV.pdf"
+  pages: 2

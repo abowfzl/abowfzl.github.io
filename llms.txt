@@ -1,0 +1,24 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+search: false
+---
+# {{ site.author.name }} ({{ site.author.native_name }})
+
+> Software engineer and technical team lead at Bajet in Tehran. Master’s student in computer science at Shahid Beheshti University, studying automated program repair. I publish code as {{ site.github_username }}.
+
+## Profile and work
+
+- [About me]({{ site.author.home | absolute_url }}): Experience, education, CVs and contact details.
+- [Projects]({{ '/portfolio/' | absolute_url }}): ErrorLens, ChunkIt, Travel Adviser and other open-source projects.
+- [Workbench]({{ '/workbench/' | absolute_url }}): Small, reproducible examples with fictional data, not production systems.
+- [GitHub](https://github.com/{{ site.github_username }}): Public repositories.
+
+## CVs
+{% for cv in site.data.cvs %}
+- [{{ cv.title }} (PDF)]({{ cv.path | absolute_url }}): {{ cv.description }}{% endfor %}
+
+## Writing
+{% for post in site.posts %}
+- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.excerpt | markdownify | strip_html | strip_newlines | strip }}{% endfor %}

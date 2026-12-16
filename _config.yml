@@ -6,16 +6,14 @@ name: "Abolfazl Moslemian"
 subtitle: "Software engineering and applied AI"
 title: Abolfazl Moslemian
 masthead_title: "Abolfazl Moslemian"
-engineering_cv: "/files/CV_Abolfazl%20Moslemian.pdf"
-research_cv: "/files/AbolfazlMoslemian-CV.pdf"
-logo: "/assets/images/monogram.png"
+logo: "/assets/images/logo.webp"
 title_separator: "-"
 email: abowfzl@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Abolfazl Moslemian is a software engineer in Tehran. He writes about banking software, practical C# and his research on how programs recover from errors.
 
-image: "/assets/images/notes/profile.jpg"
-teaser: "/assets/images/notes/profile.jpg"
+image: "/assets/images/default-preview.webp"
+teaser: "/assets/images/default-preview.webp"
 
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://abowfzl.com"
@@ -54,6 +52,8 @@ plugins:
 
 author:
   name     : "Abolfazl Moslemian"
+  native_name: "ابوالفضل مسلمیان"
+  home: "/about/"
   avatar   : "/assets/images/my-pic.jpg"
   bio      : "I build banking software and study how services recover from failures."
   location : "Tehran, Iran"

@@ -1,29 +1,85 @@
+{%- assign root_url = '/' | absolute_url -%}
+{%- assign person_id = root_url | append: '#person' -%}
+{%- assign site_id = root_url | append: '#website' -%}
+{%- assign profile_url = site.author.home | absolute_url -%}
+{%- assign profile_links = site.author.links | map: 'url' -%}
+{%- assign page_description = page.description | default: page.excerpt | default: site.description | markdownify | strip_html | strip_newlines | strip -%}
+{%- assign content_type = 'WebPage' -%}
+{%- if page.url == site.author.home -%}
+  {%- assign content_type = 'ProfilePage' -%}
+{%- elsif page.collection == 'posts' -%}
+  {%- assign content_type = 'BlogPosting' -%}
+{%- elsif page.layout == 'topics' or page.layout == 'writing' or page.url == '/portfolio/' or page.url == '/workbench/' -%}
+  {%- assign content_type = 'CollectionPage' -%}
+{%- endif -%}
 <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
       "@type": "Person",
-      "name": "Abolfazl Moslemian",
-      "alternateName": "Abowfzl",
-      "email": "mailto:abowfzl@gmail.com",
-      "url": "https://abowfzl.com",
+      "@id": {{ person_id | jsonify }},
+      "name": {{ site.author.name | jsonify }},
+      "alternateName": [{{ site.author.native_name | jsonify }}, {{ site.github_username | jsonify }}],
+      "url": {{ profile_url | jsonify }},
+      "image": {{ site.author.avatar | absolute_url | jsonify }},
       "sameAs": [
-        "https://www.linkedin.com/in/abowfzl",
-        "https://twitter.com/abowfzl",
-        "https://github.com/abowfzl",
-        "https://stackoverflow.com/users/17593676/abolfazl-moslemian"
-      ],
-      "jobTitle": "Software Engineer",
-      "alumniOf": {"@type": "EducationalOrganization", "name": "University of Qom"},
-      "affiliation": {"@type": "EducationalOrganization", "name": "Shahid Beheshti University"},
-      "image": "https://abowfzl.com/assets/images/my-pic.jpg",
-      "description": "Abolfazl Moslemian builds banking services and studies how language models might help software recover from runtime errors.",
-      "knowsAbout": [
-        "Digital Banking",
-        "Distributed Systems",
-        "Machine Learning",
-        "Software Reliability",
-        "Artificial Intelligence",
-        "LLMs"
-      ]
+        {%- assign count = 0 -%}
+        {%- for link in profile_links -%}
+          {%- if link contains 'https://' -%}
+            {%- if count > 0 -%},{%- endif -%}
+            {{ link | jsonify }}
+            {%- assign count = count | plus: 1 -%}
+          {%- endif -%}
+        {%- endfor -%}
+      ]{% if page.url == '/' or page.url == site.author.home %},
+      "description": {{ site.author.bio | jsonify }},
+      "jobTitle": ["Software Engineer", "Technical Team Lead"],
+      "worksFor": {"@type": "Organization", "name": "Simotech", "brand": {"@type": "Brand", "name": "Bajet"}},
+      "homeLocation": {"@type": "City", "name": "Tehran"},
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Qom"},
+      "affiliation": {"@type": "CollegeOrUniversity", "name": "Shahid Beheshti University"},
+      "knowsAbout": ["Digital banking", "Software engineering", "Java", "C#", "Data mining", "Automated program repair"]{% endif %}
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ site_id | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "alternateName": {{ site.github_username | jsonify }},
+      "url": {{ root_url | jsonify }},
+      "publisher": {"@id": {{ person_id | jsonify }}},
+      "inLanguage": {{ site.locale | jsonify }}
+    },
+    {
+      "@type": {{ content_type | jsonify }},
+      "@id": {{ canonical_url | append: '#content' | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "name": {{ seo_title | jsonify }},
+      "description": {{ page_description | jsonify }},
+      "inLanguage": {{ site.locale | jsonify }},
+      "isPartOf": {"@id": {{ site_id | jsonify }}},
+      "author": {"@id": {{ person_id | jsonify }}},
+      "image": {{ page_large_image | jsonify }}{% if content_type == 'BlogPosting' %},
+      "headline": {{ page_title | jsonify }},
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      {% if page.last_modified_at %}"dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},{% endif %}
+      "publisher": {"@id": {{ person_id | jsonify }}},
+      "mainEntityOfPage": {{ canonical_url | jsonify }}{% elsif content_type == 'ProfilePage' %},
+      "mainEntity": {"@id": {{ person_id | jsonify }}},
+      "hasPart": [
+        {% for cv in site.data.cvs %}
+        {
+          "@type": "DigitalDocument",
+          "name": {{ cv.title | jsonify }},
+          "description": {{ cv.description | jsonify }},
+          "url": {{ cv.path | absolute_url | jsonify }},
+          "encodingFormat": "application/pdf",
+          "about": {"@id": {{ person_id | jsonify }}}
+        }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]{% elsif page.url == '/' %},
+      "about": {"@id": {{ person_id | jsonify }}}{% endif %}
     }
+  ]
+}
 </script>
