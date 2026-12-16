@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 364" role="img" aria-labelledby="heading">
+  <title id="heading">OrdinalIgnoreCase applied after trimming</title>
+  <rect width="720" height="364" fill="#f1f5f3"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="37" y="80" width="160" height="52" rx="9" fill="#fffefa"/>
+    <text x="117" y="115" text-anchor="middle" fill="#143749" font-weight="600" font-size="24">&quot;A17&quot;</text>
+    <text x="235" y="116" text-anchor="middle" fill="#00635b" font-weight="500" font-size="32">→</text>
+    <rect x="277" y="80" width="148" height="52" rx="9" fill="#fffefa"/>
+    <text x="351" y="115" text-anchor="middle" fill="#143749" font-weight="500" font-size="26">A17</text>
+    <text x="467" y="116" text-anchor="middle" fill="#00635b" font-weight="500" font-size="32">→</text>
+    <rect x="507" y="80" width="175" height="52" rx="9" fill="#d4ece5"/>
+    <text x="594" y="115" text-anchor="middle" fill="#00635b" font-weight="600" font-size="25">Added</text>
+    <rect x="37" y="147" width="160" height="52" rx="9" fill="#fffefa"/>
+    <text x="117" y="182" text-anchor="middle" fill="#143749" font-weight="600" font-size="24">&quot;a17&quot;</text>
+    <text x="235" y="183" text-anchor="middle" fill="#00635b" font-weight="500" font-size="32">→</text>
+    <rect x="277" y="147" width="148" height="52" rx="9" fill="#fffefa"/>
+    <text x="351" y="182" text-anchor="middle" fill="#143749" font-weight="500" font-size="26">a17</text>
+    <text x="467" y="183" text-anchor="middle" fill="#00635b" font-weight="500" font-size="32">→</text>
+    <rect x="507" y="147" width="175" height="52" rx="9" fill="#ffe5cf"/>
+    <text x="594" y="182" text-anchor="middle" fill="#954224" font-weight="600" font-size="25">Duplicate</text>
+    <rect x="37" y="214" width="160" height="52" rx="9" fill="#fffefa"/>
+    <text x="117" y="249" text-anchor="middle" fill="#143749" font-weight="600" font-size="24">&quot;␣A17␣&quot;</text>
+    <text x="235" y="250" text-anchor="middle" fill="#00635b" font-weight="500" font-size="32">→</text>
+    <rect x="277" y="214" width="148" height="52" rx="9" fill="#fffefa"/>
+    <text x="351" y="249" text-anchor="middle" fill="#143749" font-weight="500" font-size="26">A17</text>
+    <text x="467" y="250" text-anchor="middle" fill="#00635b" font-weight="500" font-size="32">→</text>
+    <rect x="507" y="214" width="175" height="52" rx="9" fill="#ffe5cf"/>
+    <text x="594" y="249" text-anchor="middle" fill="#954224" font-weight="600" font-size="25">Duplicate</text>
+    <rect x="37" y="281" width="160" height="52" rx="9" fill="#fffefa"/>
+    <text x="117" y="316" text-anchor="middle" fill="#143749" font-weight="600" font-size="24">&quot;B09&quot;</text>
+    <text x="235" y="317" text-anchor="middle" fill="#00635b" font-weight="500" font-size="32">→</text>
+    <rect x="277" y="281" width="148" height="52" rx="9" fill="#fffefa"/>
+    <text x="351" y="316" text-anchor="middle" fill="#143749" font-weight="500" font-size="26">B09</text>
+    <text x="467" y="317" text-anchor="middle" fill="#00635b" font-weight="500" font-size="32">→</text>
+    <rect x="507" y="281" width="175" height="52" rx="9" fill="#d4ece5"/>
+    <text x="594" y="316" text-anchor="middle" fill="#00635b" font-weight="600" font-size="25">Added</text>
+    <text x="117" y="49" text-anchor="middle" fill="#143749" font-weight="650" font-size="25">Raw value</text>
+    <text x="351" y="49" text-anchor="middle" fill="#143749" font-weight="650" font-size="25">Trimmed</text>
+    <text x="594" y="49" text-anchor="middle" fill="#143749" font-weight="650" font-size="25">Set result</text>
+  </g>
+</svg>

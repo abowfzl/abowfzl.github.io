@@ -1,8 +1,8 @@
 # /_data/authors.yml
 
 Abolfazl Moslemian:
-  name        : "Abofazl Moslemian"
-  bio      : "Back-end developer with skills in developing maintainable, extensible cloud-based applications, mostly experience in the .NET platform and C# with good knowledge to match business requirements"
+  name        : "Abolfazl Moslemian"
+  bio      : "I build banking software and study how services recover from failures."
   avatar      : "/assets/images/my-pic.jpg"
   links:
     - label: "Email"

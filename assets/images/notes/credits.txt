@@ -1,0 +1,31 @@
+Images used in the writing archive
+-----------------------------------
+card-reader.jpg — "Card Payment (176811287)", Mañico, CC0 1.0.
+https://commons.wikimedia.org/wiki/File:Card_Payment_(176811287).jpeg
+
+airgraph.png — Apache Airflow documentation, Graph view. The Apache
+Software Foundation, Apache License 2.0 (see apache-license.txt).
+https://airflow.apache.org/docs/apache-airflow/stable/_images/dag_overview_graph1.png
+
+chunk-benchmark.png — ChunkIt, BenchmarkDotNet output by Abolfazl Moslemian.
+https://github.com/abowfzl/ChunkIt/tree/ea0eef46f42f7d6f789475586485e1497316f896
+
+errorlens-plan.png — ErrorLens, diagram by Abolfazl Moslemian.
+https://github.com/abowfzl/ErrorLens/blob/107ac1564bd2a0b0e9fc719d728de7c6785f3b70/docs/system_architecture.png
+
+stopwatch.jpg — "Ca 1970 mechanical stopwatch by Herwins Switzerland",
+R. Henrik Nilsson. Resized and re-encoded. CC BY 4.0.
+https://commons.wikimedia.org/wiki/File:Ca_1970_mechanical_stopwatch_by_Herwins_Switzerland.jpg
+https://creativecommons.org/licenses/by/4.0/
+
+bridge-build.jpg — "The Golden Gate Bridge under construction", Golden Gate
+National Recreation Area, U.S. National Park Service. Public domain.
+https://commons.wikimedia.org/wiki/File:The_Golden_Gate_Bridge_under_construction.jpg
+
+catalog.jpg — "1942", San Jose Library. Resized and re-encoded.
+This image remains under the CC BY-SA 2.0 license.
+https://commons.wikimedia.org/wiki/File:1942_2854866922_card_catalog.jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+The cover illustrations and explanatory charts were made for this site.
+The profile portrait is the existing site photograph.

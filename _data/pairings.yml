@@ -1,0 +1,16 @@
+/me/2023/11/28/post-exclude-search/: /goal/2023/12/30/how-much-i-work/
+/goal/2023/12/30/how-much-i-work/: /writing/where-a-line-belongs/
+/csharp/2024/04/20/HashSet-in-C/: /writing/one-open-draft/
+/csharp/2024/05/20/Dispose-vs-Finalize/: /writing/no-response/
+/csharp/2024/05/21/Single-and-SingleOrDefault/: /csharp/2024/04/20/HashSet-in-C/
+/ai/2024/09/24/How-LLMs-Work/: /writing/when-a-patch-passes/
+/writing/where-a-line-belongs/: /csharp/2024/04/20/HashSet-in-C/
+/writing/two-editors/: /writing/old-writer/
+/writing/when-a-patch-passes/: /writing/inherited-handler/
+/writing/no-response/: /writing/hangfire-recovery/
+/writing/replaying-a-day-in-airflow/: /writing/payment-callback-race/
+/writing/inherited-handler/: /writing/when-a-patch-passes/
+/writing/hangfire-recovery/: /writing/two-editors/
+/writing/old-writer/: /writing/one-open-draft/
+/writing/one-open-draft/: /writing/two-editors/
+/writing/payment-callback-race/: /writing/no-response/

@@ -1,0 +1,11 @@
+<nav class="lab-menu" aria-label="Interactive experiments">
+  <h2>Try one in the browser</h2>
+  {% for item in site.data.experiments %}
+    {% assign story = site.posts | where: 'url', item.path | first %}
+    <a href="{{ story.url | relative_url }}#{{ item.anchor }}">
+      <img src="{{ story.header.teaser | relative_url }}" alt="" width="90" height="56">
+      <span>{{ item.label }}<small>{{ item.hint }}</small></span>
+      <span aria-hidden="true">→</span>
+    </a>
+  {% endfor %}
+</nav>

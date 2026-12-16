@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 308" role="img" aria-labelledby="heading">
+  <title id="heading">Two mutually exclusive populations for open drafts</title>
+  <rect width="720" height="308" fill="#f1f5f3"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="39" y="30" width="257" height="61" rx="9" fill="#fffefa"/>
+    <text x="167.5" y="68.5" text-anchor="middle" fill="#143749" font-weight="600" font-size="24">Open · direct</text>
+    <text x="345" y="72" text-anchor="middle" fill="#143749" font-weight="500" font-size="37">→</text>
+    <rect x="393" y="30" width="291" height="61" rx="9" fill="#d4ece5"/>
+    <text x="538.5" y="68.5" text-anchor="middle" fill="#00635b" font-weight="600" font-size="24">Owner + kind</text>
+    <rect x="39" y="123" width="257" height="61" rx="9" fill="#fffefa"/>
+    <text x="167.5" y="161.5" text-anchor="middle" fill="#143749" font-weight="600" font-size="24">Open · invited</text>
+    <text x="345" y="165" text-anchor="middle" fill="#143749" font-weight="500" font-size="37">→</text>
+    <rect x="393" y="123" width="291" height="61" rx="9" fill="#d4ece5"/>
+    <text x="538.5" y="161.5" text-anchor="middle" fill="#00635b" font-weight="600" font-size="24">Invitation ID</text>
+    <rect x="39" y="216" width="257" height="61" rx="9" fill="#fffefa"/>
+    <text x="167.5" y="254.5" text-anchor="middle" fill="#143749" font-weight="600" font-size="24">Closed</text>
+    <text x="345" y="258" text-anchor="middle" fill="#143749" font-weight="500" font-size="37">→</text>
+    <rect x="393" y="216" width="291" height="61" rx="9" fill="#ffe5cf"/>
+    <text x="538.5" y="254.5" text-anchor="middle" fill="#954224" font-weight="600" font-size="24">No open index</text>
+  </g>
+</svg>

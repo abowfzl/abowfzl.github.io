@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 353" role="img" aria-labelledby="heading">
+  <title id="heading">Expand before rollout; contract after retiring every old writer</title>
+  <rect width="720" height="353" fill="#f1f5f3"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="34" y="58" text-anchor="start" fill="#143749" font-weight="650" font-size="26">Old build</text>
+    <text x="34" y="146" text-anchor="start" fill="#143749" font-weight="650" font-size="26">New build</text>
+    <rect x="204" y="30" width="330" height="38" rx="9" fill="#954224"/>
+    <rect x="335" y="118" width="341" height="38" rx="9" fill="#00635b"/>
+    <path d="M335 15V194M534 15V194" stroke="#759991" fill="none" stroke-width="3"/>
+    <rect x="39" y="194" width="284" height="61" rx="9" fill="#d4ece5"/>
+    <text x="181.0" y="232.5" text-anchor="middle" fill="#00635b" font-weight="600" font-size="24">Supply default</text>
+    <rect x="335" y="194" width="199" height="61" rx="9" fill="#143749"/>
+    <text x="434.5" y="232.5" text-anchor="middle" fill="#fffefa" font-weight="600" font-size="24">Both write</text>
+    <rect x="546" y="194" width="143" height="61" rx="9" fill="#fffefa"/>
+    <text x="617.5" y="232.5" text-anchor="middle" fill="#143749" font-weight="600" font-size="23">Retire old</text>
+    <text x="360" y="316" text-anchor="middle" fill="#143749" font-weight="600" font-size="24">Keep the default through the rollback window.</text>
+  </g>
+</svg>

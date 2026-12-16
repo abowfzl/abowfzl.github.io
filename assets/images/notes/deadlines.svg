@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="heading">
+  <title id="heading">Where each request stopped, relative to a single deadline</title>
+  <rect width="720" height="340" fill="#f1f5f3"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <path d="M551 56V320" stroke="#9eb2b4" fill="none" stroke-width="3"/>
+    <text x="551" y="39" text-anchor="middle" fill="#143749" font-weight="650" font-size="22">Local deadline</text>
+    <text x="23" y="106" text-anchor="start" fill="#143749" font-weight="600" font-size="23">A    HTTP 504</text>
+    <path d="M184 98H668" stroke="#d9e3df" fill="none" stroke-width="8"/>
+    <path d="M184 98H507" stroke="#00635b" fill="none" stroke-width="9"/>
+    <circle cx="507" cy="98" r="14" fill="#00635b"/>
+    <text x="23" y="196" text-anchor="start" fill="#143749" font-weight="600" font-size="23">B    Budget</text>
+    <path d="M184 188H668" stroke="#d9e3df" fill="none" stroke-width="8"/>
+    <path d="M184 188H551" stroke="#954224" fill="none" stroke-width="9"/>
+    <circle cx="551" cy="188" r="14" fill="#954224"/>
+    <text x="23" y="286" text-anchor="start" fill="#143749" font-weight="600" font-size="23">C    Caller</text>
+    <path d="M184 278H668" stroke="#d9e3df" fill="none" stroke-width="8"/>
+    <path d="M184 278H245" stroke="#143749" fill="none" stroke-width="9"/>
+    <circle cx="245" cy="278" r="14" fill="#143749"/>
+  </g>
+</svg>

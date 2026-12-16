@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" role="img" aria-labelledby="heading">
+  <title id="heading">Illustrative next-token distribution, not measured output</title>
+  <rect width="720" height="392" fill="#f1f5f3"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="40" y="58" text-anchor="start" fill="#143749" font-weight="650" font-size="32">“The train leaves from …”</text>
+    <text x="40" y="130" text-anchor="start" fill="#143749" font-weight="500" font-size="25">the</text>
+    <rect x="206" y="99" width="380" height="43" rx="9" fill="#fffefa"/>
+    <rect x="206" y="99" width="349.59999999999997" height="43" rx="7" fill="#00635b"/>
+    <text x="670" y="130" text-anchor="end" fill="#143749" font-weight="650" font-size="25">46%</text>
+    <text x="40" y="202" text-anchor="start" fill="#143749" font-weight="500" font-size="25">Tehran</text>
+    <rect x="206" y="171" width="380" height="43" rx="9" fill="#fffefa"/>
+    <rect x="206" y="171" width="235.6" height="43" rx="7" fill="#77b7ab"/>
+    <text x="670" y="202" text-anchor="end" fill="#143749" font-weight="650" font-size="25">31%</text>
+    <text x="40" y="274" text-anchor="start" fill="#143749" font-weight="500" font-size="25">platform</text>
+    <rect x="206" y="243" width="380" height="43" rx="9" fill="#fffefa"/>
+    <rect x="206" y="243" width="106.39999999999999" height="43" rx="7" fill="#77b7ab"/>
+    <text x="670" y="274" text-anchor="end" fill="#143749" font-weight="650" font-size="25">14%</text>
+    <text x="40" y="346" text-anchor="start" fill="#143749" font-weight="500" font-size="25">other tokens</text>
+    <rect x="206" y="315" width="380" height="43" rx="9" fill="#fffefa"/>
+    <rect x="206" y="315" width="68.39999999999999" height="43" rx="7" fill="#77b7ab"/>
+    <text x="670" y="346" text-anchor="end" fill="#143749" font-weight="650" font-size="25">9%</text>
+  </g>
+</svg>

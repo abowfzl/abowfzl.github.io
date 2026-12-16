@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 381" role="img" aria-labelledby="heading">
+  <title id="heading">Only one scanner claims the next generation</title>
+  <rect width="720" height="381" fill="#f1f5f3"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="201" y="35" width="318" height="61" rx="9" fill="#143749"/>
+    <text x="360.0" y="73.5" text-anchor="middle" fill="#fffefa" font-weight="600" font-size="24">Ticket · generation 8</text>
+    <path d="M360 96V124H180V155M360 124H540V155" stroke="#143749" fill="none" stroke-width="4"/>
+    <rect x="42" y="155" width="276" height="61" rx="9" fill="#fffefa"/>
+    <text x="180.0" y="193.5" text-anchor="middle" fill="#143749" font-weight="600" font-size="24">North reads 8</text>
+    <rect x="401" y="155" width="276" height="61" rx="9" fill="#fffefa"/>
+    <text x="539.0" y="193.5" text-anchor="middle" fill="#143749" font-weight="600" font-size="24">South reads 8</text>
+    <text x="180" y="261" text-anchor="middle" fill="#00635b" font-weight="500" font-size="34">↓</text>
+    <text x="540" y="261" text-anchor="middle" fill="#954224" font-weight="500" font-size="34">↓</text>
+    <rect x="42" y="284" width="276" height="61" rx="9" fill="#d4ece5"/>
+    <text x="180.0" y="322.5" text-anchor="middle" fill="#00635b" font-weight="600" font-size="24">Write intent 9</text>
+    <rect x="401" y="284" width="276" height="61" rx="9" fill="#ffe5cf"/>
+    <text x="539.0" y="322.5" text-anchor="middle" fill="#954224" font-weight="600" font-size="24">0 rows updated</text>
+  </g>
+</svg>

@@ -1,6 +1,7 @@
 ---
-title: "Posts by Category"
-layout: categories
+title: "Categories"
+layout: topics
+grouping: categories
 permalink: /categories/
-author_profile: true
+search: false
 ---

@@ -3,9 +3,13 @@ main:
     url: /
   - title: "About me"
     url: /about/
+  - title: "Projects"
+    url: /portfolio/
+  - title: "Workbench"
+    url: /workbench/
   - title: "Posts"
     url: /year-archive/
-  - title: "Tags"
+  - title: "Topics"
     url: /tags/
   - title: "CV"
-    url: "/files/CV_Abolfazl Moslemian.pdf"
+    url: "/about/#cv"

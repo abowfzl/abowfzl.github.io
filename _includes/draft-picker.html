@@ -1,0 +1,19 @@
+<figure class="experiment" id="draft-lab" data-lab="drafts" hidden>
+  <fieldset>
+    <legend>Where should the app take me?</legend>
+    <label for="arrival">I arrived via</label>
+    <select id="arrival">
+      <option value="A">Invitation A</option>
+      <option value="B">Invitation B</option>
+      <option value="direct">The ordinary application form</option>
+    </select>
+    <label for="existing">State of the earlier draft for invitation A</label>
+    <select id="existing">
+      <option value="draft">Draft</option>
+      <option value="review">Under review</option>
+      <option value="closed">Closed</option>
+    </select>
+    <output aria-live="polite"></output>
+  </fieldset>
+  <figcaption>The direct draft remains open. Invitation B has no history. Only the two choices above change.</figcaption>
+</figure>

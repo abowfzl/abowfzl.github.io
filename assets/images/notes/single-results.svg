@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 268" role="img" aria-labelledby="heading">
+  <title id="heading">Matches for reference types</title>
+  <rect width="720" height="268" fill="#f1f5f3"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="260.3333333333333" y="49" text-anchor="middle" fill="#143749" font-weight="650" font-size="23">First</text>
+    <text x="437.0" y="49" text-anchor="middle" fill="#143749" font-weight="650" font-size="23">Single</text>
+    <text x="613.6666666666666" y="49" text-anchor="middle" fill="#143749" font-weight="650" font-size="23">SingleOrDefault</text>
+    <text x="25" y="105" text-anchor="start" fill="#143749" font-weight="550" font-size="24">No match</text>
+    <rect x="175.0" y="70" width="170.66666666666666" height="52" rx="9" fill="#ffe5cf"/>
+    <text x="260.3333333333333" y="105" text-anchor="middle" fill="#954224" font-weight="600" font-size="23">Throws</text>
+    <rect x="351.66666666666663" y="70" width="170.66666666666666" height="52" rx="9" fill="#ffe5cf"/>
+    <text x="436.99999999999994" y="105" text-anchor="middle" fill="#954224" font-weight="600" font-size="23">Throws</text>
+    <rect x="528.3333333333333" y="70" width="170.66666666666666" height="52" rx="9" fill="#d4ece5"/>
+    <text x="613.6666666666666" y="105" text-anchor="middle" fill="#00635b" font-weight="600" font-size="23">null</text>
+    <text x="25" y="165" text-anchor="start" fill="#143749" font-weight="550" font-size="24">One</text>
+    <rect x="175.0" y="130" width="170.66666666666666" height="52" rx="9" fill="#d4ece5"/>
+    <text x="260.3333333333333" y="165" text-anchor="middle" fill="#00635b" font-weight="600" font-size="23">Item</text>
+    <rect x="351.66666666666663" y="130" width="170.66666666666666" height="52" rx="9" fill="#d4ece5"/>
+    <text x="436.99999999999994" y="165" text-anchor="middle" fill="#00635b" font-weight="600" font-size="23">Item</text>
+    <rect x="528.3333333333333" y="130" width="170.66666666666666" height="52" rx="9" fill="#d4ece5"/>
+    <text x="613.6666666666666" y="165" text-anchor="middle" fill="#00635b" font-weight="600" font-size="23">Item</text>
+    <text x="25" y="225" text-anchor="start" fill="#143749" font-weight="550" font-size="24">Two</text>
+    <rect x="175.0" y="190" width="170.66666666666666" height="52" rx="9" fill="#d4ece5"/>
+    <text x="260.3333333333333" y="225" text-anchor="middle" fill="#00635b" font-weight="600" font-size="23">First item</text>
+    <rect x="351.66666666666663" y="190" width="170.66666666666666" height="52" rx="9" fill="#ffe5cf"/>
+    <text x="436.99999999999994" y="225" text-anchor="middle" fill="#954224" font-weight="600" font-size="23">Throws</text>
+    <rect x="528.3333333333333" y="190" width="170.66666666666666" height="52" rx="9" fill="#ffe5cf"/>
+    <text x="613.6666666666666" y="225" text-anchor="middle" fill="#954224" font-weight="600" font-size="23">Throws</text>
+  </g>
+</svg>

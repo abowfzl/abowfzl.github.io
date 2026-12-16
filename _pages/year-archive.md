@@ -1,6 +1,7 @@
 ---
-title: "Posts by Year"
+title: "Writing"
 permalink: /year-archive/
-layout: posts
-author_profile: true
+layout: writing
+description: "Articles on software engineering, practical C#, payment systems, workflows and machine learning."
+search: false
 ---

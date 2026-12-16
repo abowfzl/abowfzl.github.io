@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="title">
+  <title id="title">Check the ledger and the provider file independently before comparing them and publishing a report.</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#adc8bd"/>
+    </pattern>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3 0 6Z" fill="#12635d"/>
+    </marker>
+  </defs>
+  <path fill="#e1f1eb" d="M0 0H720V440H0Z"/>
+  <path fill="url(#grid)" d="M0 0H720V440H0Z"/>
+  <g stroke="#12635d" stroke-width="4" fill="none" marker-end="url(#arrow)">
+    <path d="M238 121H275Q305 121 305 151V183Q305 208 330 208H347"/>
+    <path d="M238 319H275Q305 319 305 289V257Q305 232 330 232H347"/>
+    <path d="M518 220H562"/>
+  </g>
+  <g stroke="#12635d" stroke-width="3">
+    <rect x="34" y="58" width="204" height="126" rx="14" fill="#fff"/>
+    <rect x="34" y="256" width="204" height="126" rx="14" fill="#fff"/>
+    <rect x="352" y="166" width="166" height="108" rx="14" fill="#12635d"/>
+    <rect x="567" y="166" width="124" height="108" rx="14" fill="#fff"/>
+  </g>
+  <g font-family="Segoe UI, sans-serif" font-weight="600" font-size="29" text-anchor="middle" fill="#14433e">
+    <text x="136" y="113">Ledger</text>
+    <text x="136" y="311">Bank file</text>
+    <text x="435" y="230" fill="#fff">Compare</text>
+    <text x="629" y="230">Report</text>
+    <g font-family="Consolas, monospace" font-size="24">
+      <text x="136" y="151">check v1</text>
+      <text x="136" y="349" fill="#a64721">check v2</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<main id="main" class="notebook writing">
+  <header class="page__content">
+    <h1>Writing<span>.</span></h1>
+    <nav aria-label="Browse by year" class="intro-links">
+      {% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+      {% for year in years %}<a href="#{{ year.name }}">{{ year.name }}</a>{% endfor %}
+      <a href="{{ '/tags/' | relative_url }}#java">Java</a>
+      <a href="{{ '/tags/' | relative_url }}#csharp">C#</a>
+      <a href="{{ '/tags/' | relative_url }}#llms">LLMs</a>
+      <a href="{{ '/tags/' | relative_url }}">All topics →</a>
+    </nav>
+  </header>
+  {% for year in years %}
+    <section aria-labelledby="{{ year.name }}">
+      <h2 id="{{ year.name }}">{{ year.name }}</h2>
+      {% for post in year.items %}
+        {% include entry.html %}
+      {% endfor %}
+    </section>
+  {% endfor %}
+</main>

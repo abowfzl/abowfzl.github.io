@@ -1,0 +1,7 @@
+{% assign image_path = '/assets/images/notes/' | append: include.src | relative_url %}
+<figure class="plate">
+  <a href="{{ image_path }}" aria-label="View full size: {{ include.alt | escape }}">
+    <img src="{{ image_path }}" alt="{{ include.alt | escape }}" loading="lazy">
+  </a>
+  <figcaption>{{ include.caption | escape }}{% if include.source %} <a href="{{ include.source }}">{{ include.credit | escape }}</a>{% endif %}</figcaption>
+</figure>

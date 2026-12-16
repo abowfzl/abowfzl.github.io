@@ -1,0 +1,34 @@
+---
+layout: default
+---
+<main id="main" class="notebook writing topics">
+  <header class="page__content">
+    <h1 id="page-title">{{ page.title | escape }}<span>.</span></h1>
+    <p><a href="{{ '/year-archive/' | relative_url }}">Browse by year →</a></p>
+  </header>
+  {% if page.grouping == 'categories' %}
+    {% assign groups = site.categories %}
+  {% else %}
+    {% assign groups = site.tags %}
+  {% endif %}
+  {% assign groups = groups | sort %}
+  <nav class="topic-links" aria-label="Jump to a topic">
+    {% for group in groups %}
+      <a href="#{{ group.first | slugify }}">{{ group.first | replace: 'CSharp', 'C#' | replace: '-', ' ' | escape }} <span>{{ group.last.size }}</span></a>
+    {% endfor %}
+  </nav>
+  {% for group in groups %}
+    <section aria-labelledby="{{ group.first | slugify }}">
+      <h2 id="{{ group.first | slugify }}">{{ group.first | replace: 'CSharp', 'C#' | replace: '-', ' ' | escape }}</h2>
+      <ul>
+        {% for post in group.last %}
+          <li>
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
+            <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+          </li>
+        {% endfor %}
+      </ul>
+      <a class="topic-top" href="#page-title">Back to top ↑</a>
+    </section>
+  {% endfor %}
+</main>

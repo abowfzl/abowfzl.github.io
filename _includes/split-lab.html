@@ -1,0 +1,12 @@
+<figure class="plate split-lab" id="split-demo">
+  <div class="split-demo">
+    <label for="cut">Split the file at byte <output id="offset" for="cut">2</output></label>
+    <div class="byte-strip" aria-hidden="true">
+      <span>A</span><span>LF</span><span>B</span><span>LF</span><span>C</span><span>LF</span>
+    </div>
+    <input id="cut" type="range" min="0" max="6" step="1" value="2" aria-describedby="outcome">
+    <p class="owners" id="outcome" aria-live="polite">Left reads A. Right reads B and C. Skipping the first line on the right would lose B.</p>
+  </div>
+  <figcaption>Move the cut or use the arrow keys. The colors mark byte ranges; the sentence below tells you which reader owns each row.</figcaption>
+</figure>
+<script src="{{ '/assets/js/split-lab.js' | relative_url }}" defer></script>

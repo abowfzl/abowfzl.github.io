@@ -1,6 +1,7 @@
 ---
-title: "Posts by Tag"
+title: "Topics"
+layout: topics
+grouping: tags
 permalink: /tags/
-layout: tags
-author_profile: true
+search: false
 ---

@@ -1,0 +1,13 @@
+<article class="entry">
+  {% if post.header.teaser %}
+    <img src="{{ post.header.teaser | relative_url }}" alt=""{% if forloop.index > 2 or page.layout == 'writing' %} loading="lazy"{% endif %} width="216" height="132">
+  {% endif %}
+  <div class="entry-text">
+    <div class="eyebrow">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      <span>{{ post.topic | default: post.tags.first | default: post.categories.first | escape }}</span>
+    </div>
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+    <p>{{ post.excerpt | markdownify | strip_html | strip | truncate: 165 }}</p>
+  </div>
+</article>

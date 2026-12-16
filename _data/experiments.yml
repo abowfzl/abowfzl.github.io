@@ -1,0 +1,20 @@
+- path: /writing/two-editors/
+  anchor: edit-lab
+  label: Save two competing edits
+  hint: Both browser tabs remember the same version.
+- path: /writing/hangfire-recovery/
+  anchor: job-lab
+  label: Take the recovery shift
+  hint: Decide which of four jobs can be retried.
+- path: /writing/one-open-draft/
+  anchor: draft-lab
+  label: Start a draft or resume one?
+  hint: See what a different invitation changes.
+- path: /writing/replaying-a-day-in-airflow/
+  anchor: replay-lab
+  label: Replay Tuesday
+  hint: Swap a ledger and a settlement file independently.
+- path: /writing/where-a-line-belongs/
+  anchor: split-demo
+  label: Find the missing line
+  hint: Move one byte at a time through a tiny text file.

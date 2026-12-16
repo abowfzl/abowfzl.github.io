@@ -1,0 +1,19 @@
+<figure class="experiment" id="job-lab" data-lab="jobs" hidden>
+  <fieldset>
+    <legend>On the recovery desk</legend>
+    <label for="ticket">Pick an inquiry</label>
+    <select id="ticket">
+      <option value="scheduled">#31 · Retry in two minutes</option>
+      <option value="succeeded">#32 · Succeeded, customer still waiting</option>
+      <option value="unknown">#33 · Couldn’t read job storage</option>
+      <option value="failed">#34 · Failed, retries exhausted</option>
+    </select>
+    <div class="choices">
+      <button type="button" value="wait">Wait</button>
+      <button type="button" value="inspect">Investigate</button>
+      <button type="button" value="claim">Claim a retry</button>
+    </div>
+    <output aria-live="polite">What would you do with this ticket?</output>
+  </fieldset>
+  <figcaption>These are decisions for the read-only example. No button contacts a real queue.</figcaption>
+</figure>

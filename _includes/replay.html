@@ -1,0 +1,17 @@
+<figure class="experiment" data-lab="replay" id="replay-lab" hidden>
+  <fieldset>
+    <legend>Rebuild Tuesday’s report</legend>
+    <label for="ledger-rev">Ledger snapshot</label>
+    <select id="ledger-rev">
+      <option value="500">Wednesday morning · C = 500</option>
+      <option value="400">Thursday morning · C = 400</option>
+    </select>
+    <label for="file-rev">Provider file</label>
+    <select id="file-rev">
+      <option value="0">Original · B is missing</option>
+      <option value="800">Corrected · B = 800</option>
+    </select>
+    <output aria-live="polite"></output>
+  </fieldset>
+  <figcaption>Choose any pair of inputs. The signed difference is ledger minus provider, in cents.</figcaption>
+</figure>

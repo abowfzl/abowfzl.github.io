@@ -3,31 +3,35 @@ compress_html:
 
 locale: "en-US"
 name: "Abolfazl Moslemian"
-subtitle: "Personal Development Website"
+subtitle: "Software engineering and applied AI"
 title: Abolfazl Moslemian
-masthead_title: "Abowfzl"
-logo: "/assets/images/logo.webp"
+masthead_title: "Abolfazl Moslemian"
+engineering_cv: "/files/CV_Abolfazl%20Moslemian.pdf"
+research_cv: "/files/AbolfazlMoslemian-CV.pdf"
+logo: "/assets/images/monogram.png"
 title_separator: "-"
 email: abowfzl@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Abolfazl Moslemian, Principal Software Developer and Machine Learning & Data Science Specialist, specializing in C#, Python, and cloud-based applications.
+  Abolfazl Moslemian is a software engineer in Tehran. He writes about banking software, practical C# and his research on how programs recover from errors.
 
-image: "/assets/images/default-preview.webp"
-teaser: "/assets/images/default-preview.webp"
+image: "/assets/images/notes/profile.jpg"
+teaser: "/assets/images/notes/profile.jpg"
 
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://abowfzl.com"
 permalink: pretty
 twitter_username: abowfzl
+twitter:
+  username: abowfzl
 github_username:  abowfzl
 
 # Build settings
 remote_theme: "mmistakes/minimal-mistakes@4.26.2"
 minimal_mistakes_skin: "air" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
-date_format: "%Y %B %d"
+date_format: "%B %-d, %Y"
 reading_time: true
 enable_copy_code_button: true
-google-site-verification: E4Fxn_g02ZE-UlvHa8LJMKLAR_YikeuFALXyiogMUdQ
+google_site_verification: E4Fxn_g02ZE-UlvHa8LJMKLAR_YikeuFALXyiogMUdQ
 google_fonts: true
 
 search                   : true
@@ -41,7 +45,6 @@ comments:
     shortname:  abowfzl
 
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed
@@ -50,18 +53,18 @@ plugins:
   - jekyll-gzip
 
 author:
-  name     : "Abofazl Moslemian"
+  name     : "Abolfazl Moslemian"
   avatar   : "/assets/images/my-pic.jpg"
-  bio      : "Life from the perspective of a programmer ;)"
+  bio      : "I build banking software and study how services recover from failures."
   location : "Tehran, Iran"
   links:
-    - label: "Linkedin"
+    - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/abowfzl"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/abowfzl"
-    - label: "Twitter"
+    - label: "X (Twitter)"
       icon: "fab fa-fw fa-twitter-square"
       url: "https://twitter.com/abowfzl"
     - label: "Stack Overflow"
@@ -70,19 +73,16 @@ author:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
       url: "mailto:abowfzl@gmail.com"
-    # - label: "Call Me"
-    #   icon: "fa fa-fw fa-phone"
-    #   url: "tel:+989129537270"
 
 footer:
   links:
-    - label: "Twitter"
+    - label: "X (Twitter)"
       icon: "fab fa-fw fa-twitter-square"
       url: "https://twitter.com/abowfzl"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/abowfzl"
-    - label: "linkedin"
+    - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/abowfzl"
       
@@ -114,13 +114,14 @@ defaults:
       type: posts
     values:
       layout: single
+      classes: field-notes
+      breadcrumbs: false
       author_profile: true
       read_time: true
       comments: true
       share: true
       show_date: true
       related: true
-      image: /assets/images/default-preview.webp
 
       
   # _pages
@@ -209,10 +210,6 @@ kramdown:
 sass:
   sass_dir: _sass
   style: compressed
-
-# Pagination with jekyll-paginate
-paginate: 5 # amount of posts to show
-paginate_path: /page:num/
 
 # HTML Compression
 compress_html:

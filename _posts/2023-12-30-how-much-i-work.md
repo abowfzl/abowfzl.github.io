@@ -1,30 +1,33 @@
 ---
-layout: posts
-title:  "How much do I Work?"
-last_modified_at:   2023-12-30 23:58:54 +0330
-categories: Goal
-search: false
-author: Abolfazl Moslemian
-tags:
-  - life
+layout: single
+title: "What did I do with those three hours?"
+categories: [Goal]
+tags: [life]
+topic: "Work habits"
+last_modified_at: 2026-12-16 10:00:00 +0330
+excerpt: "An activity log can tell me how long I had Visual Studio open. One sentence at the end of a session tells me something more useful."
+header:
+  teaser: /assets/images/notes/time.jpg
 ---
 
-I want to introduce you to a simple tool that can manage the time you work with the computer
+I can sit down to fix one small thing in Visual Studio, look up and discover it’s dark outside. That’s what got me interested in [RescueTime](https://www.rescuetime.com/). I wanted to know where the afternoon went.
 
-When I sit at the computer, I am completely unaware of the clock and time, there is a small software that collects information about what you are doing. and sends it to its server
-{: .notice--info}
+A weekly breakdown by app is a surprisingly good memory aid. I can see a stretch in the editor, a detour through Stack Overflow and a much longer visit to Telegram than I’d have guessed.
 
+The part I’d take with a pinch of salt is the productivity score.
 
-Analyzing the time you spent on each software, it can help you to be more productive.
+{% include plate.html src="time-blocks.svg" alt="Two equal thirty-minute bars: one spent fixing a test and one rereading a file." caption="An illustration, not my activity data. The editor was in focus for the same amount of time in both sessions." %}
 
-For example, #Visual Studio, #Notepad++ or #StackOverflow Websit, and #CodeProject website have a positive rating as a programmer.
+## The conversation that saved the afternoon
 
-And social networks, checking email during work time is a negative point
+Suppose I spend an hour trying to reproduce a checkout bug. A five-minute conversation with a teammate finally tells me it only happens on a holiday. If the editor counts as productive time and chat counts as a distraction, the score has the story backwards.
 
-You can determine in your dashboard whether a certain software or a certain site has a positive score or not
+Here’s a small experiment to try for a week. At the end of one session each day, finish this sentence:
 
-And every week it gives you a report that this week your performance was so much and you were so active on Telegram
+> I started out thinking … Now I know …
 
-In short, it hurts me a lot
+For the checkout example, I’d write: “I thought the delivery date depended on stock. Now I know the warehouse calendar can move it by a day.”
 
-If you want to use it, you can download it from this website rescuetime
+On Friday, compare those five lines with the activity report. I’d look for one thing to change next week. In this example I’d ask for the failing order date before I opened the debugger.
+
+One practical caution: window titles and URLs can contain customer or project names. Check what the tracker collects and what your employer permits before enabling it on a work machine.

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 208" role="img" aria-labelledby="heading">
+  <title id="heading">A post can be omitted from search and still be public</title>
+  <rect width="720" height="208" fill="#f1f5f3"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="307.8333333333333" y="49" text-anchor="middle" fill="#143749" font-weight="650" font-size="23">Direct link</text>
+    <text x="465.5" y="49" text-anchor="middle" fill="#143749" font-weight="650" font-size="23">Archive</text>
+    <text x="623.1666666666666" y="49" text-anchor="middle" fill="#143749" font-weight="650" font-size="23">Lunr</text>
+    <text x="25" y="105" text-anchor="start" fill="#143749" font-weight="550" font-size="24">Normal post</text>
+    <rect x="232.0" y="70" width="151.66666666666666" height="52" rx="9" fill="#d4ece5"/>
+    <text x="307.8333333333333" y="105" text-anchor="middle" fill="#00635b" font-weight="600" font-size="23">Visible</text>
+    <rect x="389.66666666666663" y="70" width="151.66666666666666" height="52" rx="9" fill="#d4ece5"/>
+    <text x="465.49999999999994" y="105" text-anchor="middle" fill="#00635b" font-weight="600" font-size="23">Visible</text>
+    <rect x="547.3333333333333" y="70" width="151.66666666666666" height="52" rx="9" fill="#d4ece5"/>
+    <text x="623.1666666666666" y="105" text-anchor="middle" fill="#00635b" font-weight="600" font-size="23">Visible</text>
+    <text x="25" y="165" text-anchor="start" fill="#143749" font-weight="550" font-size="24">search: false</text>
+    <rect x="232.0" y="130" width="151.66666666666666" height="52" rx="9" fill="#d4ece5"/>
+    <text x="307.8333333333333" y="165" text-anchor="middle" fill="#00635b" font-weight="600" font-size="23">Visible</text>
+    <rect x="389.66666666666663" y="130" width="151.66666666666666" height="52" rx="9" fill="#d4ece5"/>
+    <text x="465.49999999999994" y="165" text-anchor="middle" fill="#00635b" font-weight="600" font-size="23">Visible</text>
+    <rect x="547.3333333333333" y="130" width="151.66666666666666" height="52" rx="9" fill="#ffe5cf"/>
+    <text x="623.1666666666666" y="165" text-anchor="middle" fill="#954224" font-weight="600" font-size="23">Hidden</text>
+  </g>
+</svg>

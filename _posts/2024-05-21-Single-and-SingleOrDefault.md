@@ -1,116 +1,56 @@
 ---
-classes: wide
-title:  "C# Internals - Single and SingleOrDefault"
-categories: CSharp
+title: "Before you replace Single with First"
+categories: [CSharp]
+tags: [CSharp, singleordefault, single, internals]
+topic: "C# · LINQ"
+last_modified_at: 2026-12-16 10:00:00 +0330
+excerpt: "How far does LINQ really have to read? A short iterator makes the difference between finding one match and proving it’s unique visible."
 header:
-  teaser: /assets/images/single-singleordefault.png
-author: Abolfazl Moslemian
-tags:
-  - CSharp 
-  - singleordefault
-  - single
-  - internals
+  teaser: /assets/images/notes/single.jpg
 ---
 
-Many developers occasionally use the LINQ methods `First` and `FirstOrDefault` as substitutes for `Single` and `SingleOrDefault`. This practice stems from the belief that `Single` traverses "all" items in an Enumerable to find the result, whereas `First` and `FirstOrDefault` do not need to traverse the entire Enumerable, making them faster.
-{: .notice--info}
+A customer can have several addresses but only one default. A query for the default address starts throwing after an import. Someone proposes changing `SingleOrDefault` to `FirstOrDefault`.
 
-However, replacing `Single` with `First` is not always feasible, as these two methods serve different purposes and cannot always be interchanged. Despite their distinct functionalities, there are instances where they can be swapped.
-{: .notice--info}
+The exception disappears. Which address will the next parcel go to?
 
-<img src="/assets/images/WrongAssumption.webp" alt="WrongAssumption" style="margin:auto">
+That’s the question I’d ask before looking at a benchmark. “Give me a match” and “tell me if there’s more than one” are different requests.
 
-The SingleOrDefault method does not always traverse "all" items of an Enumerable. ❌
-{: .notice--info}
+{% include plate.html src="single-results.svg" alt="First and Single throw on no match. SingleOrDefault returns null for a reference type. Both Single methods throw on multiple matches." caption="Results for a sequence of non-null reference values. For an int, the default is 0, which could also be a real result." %}
 
-If we call `Single<T>` or `SingleOrDefault<T>` without passing any Predicate, three scenarios can occur:
+## Watch the iterator
 
-- If there are zero items, the default value of type T is returned.
-- If there is exactly one item, item [0] of the Enumerable is returned.
-- If there are more than one items, an error is thrown.
+Here’s a way to see what LINQ to Objects reads without opening the debugger. Run one query at a time in a console application.
 
-```
-public static TSource SingleOrDefault<TSource>(this IEnumerable<TSource> source)
+```csharp
+static IEnumerable<int> Trace()
 {
-  if (source == null)
-    throw Error.ArgumentNull(nameof (source));
-    
-  if (source is IList<TSource> sourceList)
-  {
-    switch (sourceList.Count)
+    foreach (var n in new[] { 1, 2, 3, 4, 5 })
     {
-      case 0:
-        return default (TSource);
-        
-      case 1:
-        return sourceList[0];
+        Console.WriteLine($"Read {n}");
+        yield return n;
     }
-  }
-  else
-  {
-    using (IEnumerator<TSource> enumerator = source.GetEnumerator())
-    {
-      if (!enumerator.MoveNext())
-        return default (TSource);
-        
-      TSource current = enumerator.Current;
-      
-      if (!enumerator.MoveNext())
-        return current;
-    }
-  }
-  
-  throw Error.MoreThanOneElement();
 }
+
+var result = Trace().SingleOrDefault(n => n % 2 == 0);
 ```
 
-When these methods are called with a Predicate, they traverse the Enumerable and during this process, three situations can arise:
+Before you run it, does the iterator ever reach 5?
 
-- If no item matches the Predicate, the default value of T is returned.
-- If one item is found, the traversal continues. If another matching item is found, an error is thrown immediately. This second item could be the next one (1+) or any subsequent item (N+1).
-- If no additional matching items are found, the first matching item is returned.
+<details class="margin-note" markdown="1">
+<summary>Reveal the trace for four queries</summary>
 
-```
-public static TSource SingleOrDefault<TSource>(
-      this IEnumerable<TSource> source,
-      Func<TSource, bool> predicate)
-{
-  if (source == null)
-    throw Error.ArgumentNull(nameof (source));
-    
-  if (predicate == null)
-    throw Error.ArgumentNull(nameof (predicate));
-    
-  using (IEnumerator<TSource> enumerator = source.GetEnumerator())
-  {
-    while (enumerator.MoveNext())
-    {
-      TSource current = enumerator.Current;
-      
-      if (predicate(current))
-      {
-        while (enumerator.MoveNext())
-        {
-          if (predicate(enumerator.Current))
-            throw Error.MoreThanOneMatch();
-        }
-        
-        return current;
-      }
-    }
-  }
-  
-  return default (TSource);
-}
-```
+- With `First(n => n % 2 == 0)`, the trace stops at **2**. The first even number is enough.
+- With `SingleOrDefault(n => n % 2 == 0)`, it stops at **4** and throws. The second match is enough to prove the data violates the rule.
+- With `Single(n => n == 2)`, it reads all five values. The last one might have been another 2.
 
-In conclusion ✅ :
+There’s an interesting fourth case. Remove the predicate entirely: `Trace().Single()`. The second element settles the question. On a list, LINQ can often inspect the count directly. The blanket claim that *Single always reads the entire sequence* misses both cases.
 
-```
-SingleOrDefault<TSource>(this IEnumerable<TSource> source) → O(1)
-    
-SingleOrDefault<TSource>(
-  this IEnumerable<TSource> source, Func<TSource, bool> predicate) → O(N)
-```
-> Microsoft’s CoreFX Repo: [Single.cs](https://github.com/dotnet/corefx/blob/master/src/System.Linq/src/System/Linq/Single.cs)
+</details>
 
+## Back to the parcel
+
+If the business rule really is “at most one default,” I’d keep `SingleOrDefault`, repair the imported records and enforce uniqueness in storage. If the rule is “use the most recently confirmed address,” I’d order by confirmation time and a stable tie-breaker, then use `FirstOrDefault`.
+
+The iterator above illustrates in-memory LINQ. For an `IQueryable` backed by a database, inspect the SQL your provider generates and its execution plan. The number of rows returned to C# tells you very little about the number the database read.
+
+[The .NET implementation of Single](https://github.com/dotnet/runtime/blob/main/src/libraries/System.Linq/src/System/Linq/Single.cs) · [SingleOrDefault overloads](https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.singleordefault)

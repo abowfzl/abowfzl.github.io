@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 391" role="img" aria-labelledby="heading">
+  <title id="heading">Closing a file and reclaiming managed memory are different events</title>
+  <rect width="720" height="391" fill="#f1f5f3"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="40" y="49" text-anchor="start" fill="#143749" font-weight="650" font-size="27">A file opened with using</text>
+    <rect x="39" y="84" width="165" height="68" rx="9" fill="#d4ece5"/>
+    <text x="121" y="128" text-anchor="middle" fill="#00635b" font-weight="650" font-size="26">Open</text>
+    <text x="243" y="129" text-anchor="middle" fill="#143749" font-weight="500" font-size="35">→</text>
+    <rect x="278" y="84" width="165" height="68" rx="9" fill="#d4ece5"/>
+    <text x="360" y="128" text-anchor="middle" fill="#00635b" font-weight="650" font-size="26">Write</text>
+    <text x="482" y="129" text-anchor="middle" fill="#143749" font-weight="500" font-size="35">→</text>
+    <rect x="517" y="84" width="165" height="68" rx="9" fill="#ffe5cf"/>
+    <text x="599" y="128" text-anchor="middle" fill="#954224" font-weight="650" font-size="26">Dispose</text>
+    <text x="600" y="191" text-anchor="middle" fill="#954224" font-weight="650" font-size="22">Scope ends</text>
+    <text x="40" y="259" text-anchor="start" fill="#143749" font-weight="650" font-size="27">Managed memory</text>
+    <rect x="39" y="290" width="319" height="67" rx="9" fill="#fffefa"/>
+    <text x="198" y="333" text-anchor="middle" fill="#143749" font-weight="500" font-size="24">No live references</text>
+    <text x="392" y="333" text-anchor="middle" fill="#00635b" font-weight="500" font-size="35">→</text>
+    <rect x="431" y="290" width="250" height="67" rx="9" fill="#d4ece5"/>
+    <text x="556" y="333" text-anchor="middle" fill="#00635b" font-weight="650" font-size="24">Eligible for GC</text>
+  </g>
+</svg>

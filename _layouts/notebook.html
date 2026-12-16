@@ -1,0 +1,38 @@
+---
+layout: default
+---
+<main id="main" class="notebook">
+  <header class="intro">
+    <div>
+      <p class="eyebrow">Tehran, Iran</p>
+      <h1>Hi, I’m Abolfazl<span>.</span></h1>
+      <div class="page__content">{{ content }}</div>
+      <div class="intro-links">
+        <a href="{{ '/about/' | relative_url }}">More about me <span aria-hidden="true">→</span></a>
+        <a href="{{ '/about/' | relative_url }}#cv">View both CVs</a>
+        <a href="mailto:{{ site.email }}">Email me</a>
+      </div>
+    </div>
+    <figure>
+      <img src="{{ site.author.avatar | relative_url }}" width="400" height="400" alt="Abolfazl Moslemian">
+    </figure>
+  </header>
+
+  <aside class="bench-strip" aria-label="Featured experiment">
+    <img src="{{ '/assets/images/notes/editors.jpg' | relative_url }}" alt="" width="110" height="66">
+    <div><p class="eyebrow">On the workbench</p>
+      <a href="{{ '/writing/two-editors/' | relative_url }}#edit-lab">Can you save two edits without losing one?</a>
+    </div>
+    <a class="bench-all" href="{{ '/workbench/' | relative_url }}">All experiments →</a>
+  </aside>
+
+  <section aria-labelledby="latest">
+    <div class="section-title">
+      <h2 id="latest">Recent writing</h2>
+      <a href="{{ '/year-archive/' | relative_url }}">All posts <span aria-hidden="true">→</span></a>
+    </div>
+    {% for post in site.posts limit:5 %}
+      {% include entry.html %}
+    {% endfor %}
+  </section>
+</main>

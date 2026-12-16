@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 348" role="img" aria-labelledby="heading">
+  <title id="heading">Two entirely different sessions look the same in an activity log</title>
+  <rect width="720" height="348" fill="#f1f5f3"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="40" y="54" text-anchor="start" fill="#143749" font-weight="650" font-size="29">Two half hours in the editor</text>
+    <text x="42" y="112" text-anchor="start" fill="#143749" font-weight="500" font-size="25">A failing test, then a fix</text>
+    <text x="678" y="112" text-anchor="end" fill="#143749" font-weight="650" font-size="24">30 min</text>
+    <rect x="41" y="133" width="99" height="47" rx="4" fill="#00635b"/>
+    <rect x="149" y="133" width="99" height="47" rx="4" fill="#00635b"/>
+    <rect x="257" y="133" width="99" height="47" rx="4" fill="#00635b"/>
+    <rect x="365" y="133" width="99" height="47" rx="4" fill="#00635b"/>
+    <rect x="473" y="133" width="99" height="47" rx="4" fill="#00635b"/>
+    <rect x="581" y="133" width="99" height="47" rx="4" fill="#00635b"/>
+    <text x="42" y="244" text-anchor="start" fill="#143749" font-weight="500" font-size="25">Rereading the same file</text>
+    <text x="678" y="244" text-anchor="end" fill="#143749" font-weight="650" font-size="24">30 min</text>
+    <rect x="41" y="265" width="99" height="47" rx="4" fill="#00635b"/>
+    <rect x="149" y="265" width="99" height="47" rx="4" fill="#00635b"/>
+    <rect x="257" y="265" width="99" height="47" rx="4" fill="#00635b"/>
+    <rect x="365" y="265" width="99" height="47" rx="4" fill="#00635b"/>
+    <rect x="473" y="265" width="99" height="47" rx="4" fill="#00635b"/>
+    <rect x="581" y="265" width="99" height="47" rx="4" fill="#00635b"/>
+  </g>
+</svg>

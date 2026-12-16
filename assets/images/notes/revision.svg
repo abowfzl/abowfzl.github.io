@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 287" role="img" aria-labelledby="heading">
+  <title id="heading">Which comparison did the second writer use?</title>
+  <rect width="720" height="287" fill="#f1f5f3"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="38" y="51" text-anchor="start" fill="#143749" font-weight="650" font-size="29">A stale form arrives</text>
+    <rect x="33" y="87" width="190" height="61" rx="9" fill="#fffefa"/>
+    <text x="128.0" y="125.5" text-anchor="middle" fill="#143749" font-weight="600" font-size="24">Form read 7</text>
+    <text x="248" y="128" text-anchor="middle" fill="#00635b" font-weight="500" font-size="36">→</text>
+    <rect x="284" y="87" width="154" height="61" rx="9" fill="#143749"/>
+    <text x="361.0" y="125.5" text-anchor="middle" fill="#fffefa" font-weight="600" font-size="24">Row is 8</text>
+    <text x="474" y="128" text-anchor="middle" fill="#00635b" font-weight="500" font-size="36">→</text>
+    <rect x="510" y="87" width="178" height="61" rx="9" fill="#ffe5cf"/>
+    <text x="599.0" y="125.5" text-anchor="middle" fill="#954224" font-weight="600" font-size="24">Conflict</text>
+    <rect x="33" y="191" width="190" height="61" rx="9" fill="#fffefa"/>
+    <text x="128.0" y="229.5" text-anchor="middle" fill="#143749" font-weight="600" font-size="24">API read 8</text>
+    <text x="248" y="232" text-anchor="middle" fill="#00635b" font-weight="500" font-size="36">→</text>
+    <rect x="284" y="191" width="154" height="61" rx="9" fill="#143749"/>
+    <text x="361.0" y="229.5" text-anchor="middle" fill="#fffefa" font-weight="600" font-size="24">Row is 8</text>
+    <text x="474" y="232" text-anchor="middle" fill="#00635b" font-weight="500" font-size="36">→</text>
+    <rect x="510" y="191" width="178" height="61" rx="9" fill="#d4ece5"/>
+    <text x="599.0" y="229.5" text-anchor="middle" fill="#00635b" font-weight="600" font-size="24">Overwrites</text>
+  </g>
+</svg>
