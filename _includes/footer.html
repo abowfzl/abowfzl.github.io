@@ -13,9 +13,12 @@
             <li>
                 <a href="https://www.linkedin.com/in/abowfzl" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
             </li>
+            {% assign stack_profile = site.author.links | where: 'label', 'Stack Overflow' | first %}
+            {% if stack_profile.url %}
             <li>
-                <a href="https://stackoverflow.com/users/17593676/abolfazl-moslemian" rel="me"><i class="fab fa-fw fa-stack-overflow" aria-hidden="true"></i> Stack Overflow</a>
+                <a href="{{ stack_profile.url | escape }}" rel="me"><i class="fab fa-fw fa-stack-overflow" aria-hidden="true"></i> Stack Overflow</a>
             </li>
+            {% endif %}
             <li>
                 <a href="/feed.xml"><i class="fas fa-fw fa-rss-square" aria-hidden="true"></i> Feed</a>
             </li>
